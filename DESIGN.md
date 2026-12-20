@@ -9,3 +9,5 @@
 - Interacción: navegación por anclas, filtros y búsqueda, favoritos locales, diálogo accesible y consultas con texto contextual.
 - Móvil: menú plegable, categorías verticales, colección de dos columnas, novedades con desplazamiento horizontal.
 - Fuente de datos común: `src/lib/business.ts`. Una nota discreta de muestra al pie, sin precios ni disponibilidad inventados.
+- Colección con nombres reconocibles de productos y líneas de las publicaciones. Showroom con dirección y datos de visita, sin monograma inventado.
+- WhatsApp, Instagram y Facebook se destacan en una franja persistente con texto e iconos. Las novedades de Instagram evitan repetir publicaciones usadas en la colección.

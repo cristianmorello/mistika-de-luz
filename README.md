@@ -35,7 +35,7 @@ npm run preview
 - `public/images/`: imágenes de las publicaciones públicas de la cuenta comercial indicadas en `docs/FUENTES.md`.
 - `src/App.tsx`: presentación, showroom y preguntas frecuentes.
 
-No hay precios, horarios, testimonios, certificaciones ni stock inventados. La imagen tipográfica del showroom es un recurso gráfico; no se presenta como una fotografía del local. La colección muestra selecciones de publicaciones, no un inventario.
+No hay precios, horarios, testimonios, certificaciones ni stock inventados. El showroom presenta la dirección y la modalidad de visita, sin una fotografía ni un monograma inventados. La colección muestra selecciones de publicaciones, no un inventario.
 
 No hay panel administrativo ni base de datos en esta versión. Para cambiar la selección editamos los archivos anteriores y volvemos a desplegar. Las novedades pueden actualizarse desde Instagram al conectar la integración oficial. La API nunca crea productos de catálogo a partir de publicaciones.
 

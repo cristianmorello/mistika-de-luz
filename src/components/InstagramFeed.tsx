@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Instagram } from "lucide-react";
-import { business } from "../lib/business";
+import { business, products } from "../lib/business";
 import {
   featuredPosts,
   isInstagramPost,
@@ -26,7 +26,19 @@ export default function InstagramFeed() {
           !Array.isArray(body.posts)
         )
           return;
-        const validPosts = body.posts.filter(isInstagramPost).slice(0, 6);
+        const collectionPosts = new Set(
+          products.map((product) => product.post),
+        );
+        const validPosts = body.posts
+          .filter(isInstagramPost)
+          .filter((post) => {
+            const shortcode = new URL(post.permalink).pathname
+              .split("/")
+              .filter(Boolean)
+              .at(-1);
+            return !shortcode || !collectionPosts.has(shortcode);
+          })
+          .slice(0, 6);
         if (validPosts.length) setPosts(validPosts);
       })
       .catch((error) => {

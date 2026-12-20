@@ -29,4 +29,11 @@ Copias locales de las imágenes de portada públicas publicadas en el Instagram 
 
 Estas imágenes no acreditan stock, originalidad de marcas, calidad ni autenticidad de los productos; el sitio no hace esas afirmaciones. El solicitante indicó usar el material del negocio. Antes de producción, confirmar con la titular los derechos de reutilización y la vigencia del contenido.
 
-La marca tipográfica y el monograma del showroom se diseñaron para esta demostración y no se presentan como el logo oficial. No se inventó una fotografía del showroom.
+La cabecera usa el nombre del negocio en texto. La sección del showroom muestra la dirección y la modalidad de visita, sin monograma ni fotografía inventada del local.
+
+Publicaciones adicionales para que Instagram muestre imágenes distintas a la colección:
+
+| Archivo                    | Publicación                                              |
+| -------------------------- | -------------------------------------------------------- |
+| `instagram-perfumeria.jpg` | <https://www.instagram.com/mist.ikadeluz/p/DeftPJeMgVB/> |
+| `instagram-fragancias.jpg` | <https://www.instagram.com/mist.ikadeluz/p/DeftGOXMjVs/> |

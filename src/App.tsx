@@ -7,6 +7,8 @@ import {
   Check,
   ChevronDown,
   Heart,
+  Instagram,
+  Facebook,
   MapPin,
   Menu,
   MessageCircle,
@@ -150,6 +152,44 @@ export default function App() {
             </button>
           </div>
         </div>
+        <nav className="social-strip container" aria-label="Redes y contacto">
+          <a
+            className="social-channel social-whatsapp"
+            href={whatsappLink()}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <MessageCircle size={19} />
+            <span>
+              WhatsApp<small>Consultas y visitas</small>
+            </span>
+            <ArrowUpRight size={15} />
+          </a>
+          <a
+            className="social-channel social-instagram"
+            href={business.instagram}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <Instagram size={19} />
+            <span>
+              Instagram<small>@mist.ikadeluz</small>
+            </span>
+            <ArrowUpRight size={15} />
+          </a>
+          <a
+            className="social-channel social-facebook"
+            href={business.facebook}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <Facebook size={19} />
+            <span>
+              Facebook<small>Mistika de Luz</small>
+            </span>
+            <ArrowUpRight size={15} />
+          </a>
+        </nav>
       </header>
       <main id="contenido">
         <section className="hero container" id="inicio">
@@ -284,7 +324,7 @@ export default function App() {
               <div>
                 <p className="eyebrow">UNA SELECCIÓN PARA DESCUBRIR</p>
                 <h2>
-                  Tu próximo <em>favorito.</em>
+                  La <em>colección.</em>
                 </h2>
               </div>
               <a
@@ -431,26 +471,38 @@ export default function App() {
           className="showroom-section section-pad container"
           id="showroom"
         >
-          <div className="showroom-art">
-            <div className="showroom-monogram">
-              <Sparkles size={35} strokeWidth={0.8} />
-              <span>
-                M<span className="monogram-i">L</span>
-              </span>
-              <small>MISTIKA DE LUZ</small>
+          <div className="showroom-location">
+            <p className="eyebrow">
+              <MapPin size={17} /> NUESTRO SHOWROOM
+            </p>
+            <h3>{business.address}</h3>
+            <p className="location-city">{business.city}</p>
+            <div className="visit-information">
+              <CalendarDays size={23} strokeWidth={1.5} />
+              <div>
+                <strong>Tu visita, con cita previa</strong>
+                <p>
+                  Escribinos para coordinar el día y el horario antes de venir.
+                </p>
+              </div>
             </div>
-            <div className="showroom-art-bottom">
-              <span>
-                PUERTO MADRYN
-                <br />
-                CHUBUT, ARGENTINA
-              </span>
-              <span>
-                UN ESPACIO
-                <br />
-                PARA VOS ↗
-              </span>
-            </div>
+            <a
+              className="button button-dark"
+              href={business.maps}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Ver cómo llegar <ArrowUpRight size={18} />
+            </a>
+            <a
+              className="location-contact"
+              href={whatsappLink()}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <MessageCircle size={18} />
+              {business.displayPhone}
+            </a>
           </div>
           <div className="showroom-copy">
             <p className="eyebrow">TE ESPERAMOS EN NUESTRO ESPACIO</p>

@@ -667,70 +667,6 @@ svg {
   gap: 100px;
   align-items: center;
 }
-.showroom-art {
-  background: #dfe3d6;
-  aspect-ratio: 0.94;
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 35px;
-  overflow: hidden;
-}
-.showroom-art:before,
-.showroom-art:after {
-  content: "";
-  position: absolute;
-  border: 1px solid #b5bda459;
-  border-radius: 50%;
-  width: 470px;
-  height: 470px;
-  left: -230px;
-  top: -210px;
-}
-.showroom-art:after {
-  width: 550px;
-  height: 550px;
-  left: auto;
-  right: -360px;
-  top: 240px;
-}
-.showroom-monogram {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  color: #657256;
-}
-.showroom-monogram > span {
-  font-family: var(--serif);
-  font-size: 150px;
-  letter-spacing: -28px;
-  line-height: 1.25;
-  margin-left: -15px;
-}
-.monogram-i {
-  font-style: italic;
-  color: #8c967f;
-  margin-left: -10px;
-}
-.showroom-monogram small {
-  letter-spacing: 5px;
-  font-size: 10px;
-  margin-left: 8px;
-}
-.showroom-art-bottom {
-  position: absolute;
-  bottom: 28px;
-  left: 28px;
-  right: 28px;
-  display: flex;
-  justify-content: space-between;
-  font-size: 8px;
-  letter-spacing: 1.5px;
-}
-.showroom-art-bottom span:last-child {
-  text-align: right;
-}
 .showroom-copy > p:not(.eyebrow) {
   font-size: 12px;
   color: var(--muted);
@@ -1307,21 +1243,6 @@ svg {
   .how-section {
     gap: 35px;
   }
-  .showroom-art {
-    aspect-ratio: 0.75;
-  }
-  .showroom-art-bottom {
-    left: 20px;
-    right: 20px;
-    font-size: 6px;
-  }
-  .showroom-monogram > span {
-    font-size: 120px;
-  }
-  .showroom-monogram small {
-    font-size: 8px;
-    letter-spacing: 3px;
-  }
   .showroom-copy > p:not(.eyebrow) {
     font-size: 11px;
     margin-top: 16px;
@@ -1595,17 +1516,6 @@ svg {
     flex-direction: column;
     gap: 32px;
   }
-  .showroom-art {
-    width: 100%;
-    aspect-ratio: 1.15;
-  }
-  .showroom-monogram > span {
-    font-size: 132px;
-  }
-  .showroom-art-bottom {
-    font-size: 7px;
-    bottom: 20px;
-  }
   .showroom-copy > p:not(.eyebrow) {
     font-size: 12px;
   }
@@ -1770,6 +1680,141 @@ svg {
   }
   .dialog-copy > p:not(.eyebrow) {
     font-size: 11px;
+  }
+}
+.social-strip {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding-bottom: 13px;
+}
+.social-channel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 9px 22px;
+  border: 1px solid #d4d9cd;
+  min-width: 195px;
+  background: #f0f1e9;
+  transition: background 0.2s;
+}
+.social-channel > span {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.social-channel small {
+  display: block;
+  font-size: 9px;
+  font-weight: 400;
+  opacity: 0.8;
+}
+.social-whatsapp {
+  background: #354b38;
+  color: white;
+  border-color: #354b38;
+}
+.social-instagram {
+  color: #824653;
+  background: #f2e7e7;
+  border-color: #e7d5d8;
+}
+.social-facebook {
+  color: #385d85;
+  background: #e9eef3;
+  border-color: #d3dee8;
+}
+.social-channel:hover {
+  filter: brightness(0.94);
+}
+.showroom-location {
+  padding: 48px 38px;
+  background: #e8ebdf;
+  border-top: 2px solid #aab39a;
+}
+.showroom-location h3 {
+  font-family: var(--serif);
+  font-size: 58px;
+  line-height: 1.15;
+}
+.location-city {
+  color: #65715c;
+  font-size: 13px;
+  margin-top: 8px;
+}
+.visit-information {
+  display: flex;
+  gap: 16px;
+  border-block: 1px solid #cbd2bd;
+  padding-block: 25px;
+  margin-block: 30px;
+}
+.visit-information strong {
+  font-size: 12px;
+  font-weight: 500;
+}
+.visit-information p {
+  font-size: 12px;
+  color: #68725e;
+  margin-top: 8px;
+}
+.location-contact {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+  padding-top: 24px;
+}
+html {
+  scroll-padding-top: 165px;
+}
+@media (max-width: 800px) {
+  .social-channel {
+    min-width: 0;
+    flex: 1;
+    padding-inline: 12px;
+    gap: 8px;
+  }
+  .social-channel small {
+    display: none;
+  }
+  .showroom-location {
+    padding: 35px 25px;
+  }
+  .showroom-location h3 {
+    font-size: 45px;
+  }
+}
+@media (max-width: 580px) {
+  .social-strip {
+    gap: 7px;
+    padding-bottom: 11px;
+  }
+  .social-channel {
+    padding: 9px 8px;
+    min-height: 42px;
+    gap: 6px;
+  }
+  .social-channel > span {
+    font-size: 10px;
+  }
+  .social-channel > svg:first-child {
+    width: 16px;
+  }
+  .social-channel > svg:last-child {
+    display: none;
+  }
+  .showroom-location {
+    width: 100%;
+    padding: 35px 26px;
+  }
+  .showroom-location h3 {
+    font-size: 51px;
+  }
+  html {
+    scroll-padding-top: 140px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

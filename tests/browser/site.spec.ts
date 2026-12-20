@@ -46,9 +46,7 @@ test("la colección filtra, consulta y conserva favoritos", async ({ page }) => 
   );
   await page.getByRole("button", { name: "Perfumes", exact: true }).click();
   await expect(page.locator(".product-card")).toHaveCount(2);
-  await page
-    .getByRole("button", { name: "Ver Una fragancia para vos", exact: true })
-    .click();
+  await page.getByRole("button", { name: "Ver VV.LOVE", exact: true }).click();
   const dialog = page.getByRole("dialog");
   await expect(dialog).toBeVisible();
   await expect(
@@ -58,7 +56,7 @@ test("la colección filtra, consulta y conserva favoritos", async ({ page }) => 
   await expect(dialog).not.toBeVisible();
   await page
     .getByRole("button", {
-      name: "Guardar Una fragancia para vos en favoritos",
+      name: "Guardar VV.LOVE en favoritos",
     })
     .click();
   await page.reload();
@@ -77,7 +75,9 @@ test("navegación, imágenes, preguntas y contenido real", async ({
   const images = page.locator("img");
   await page.locator("#como-comprar").scrollIntoViewIfNeeded();
   await expect(
-    page.getByRole("link", { name: "Facebook", exact: true }),
+    page
+      .locator(".site-footer")
+      .getByRole("link", { name: "Facebook", exact: true }),
   ).toHaveAttribute("href", "https://www.facebook.com/mistika.tienda54");
   await page
     .getByText("¿Cómo puedo visitar el showroom?", { exact: true })

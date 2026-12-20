@@ -30,7 +30,7 @@ export const products: Product[] = [
   {
     id: "carteras",
     category: "carteras",
-    name: "Carteras con personalidad",
+    name: "Carteras estampadas",
     description:
       "Texturas, estampados y detalles para acompañarte todos los días. Consultanos por los modelos disponibles.",
     image: "/images/carteras.jpg",
@@ -40,7 +40,7 @@ export const products: Product[] = [
   {
     id: "bolsos",
     category: "carteras",
-    name: "Tu próximo favorito",
+    name: "Bolsos de verano",
     description:
       "Una selección de bolsos y carteras para descubrir en el showroom y elegir con calma.",
     image: "/images/bolsos.jpg",
@@ -50,7 +50,7 @@ export const products: Product[] = [
   {
     id: "perfumes",
     category: "perfumes",
-    name: "Una fragancia para vos",
+    name: "VV.LOVE",
     description:
       "Perfumería para regalar o encontrar ese aroma que te identifica. Preguntanos por las opciones actuales.",
     image: "/images/perfumes.jpg",
@@ -60,7 +60,7 @@ export const products: Product[] = [
   {
     id: "fragancias",
     category: "perfumes",
-    name: "Aromas que quedan",
+    name: "Only You · Perfume Collection",
     description:
       "Descubrí nuestra selección de fragancias. Te ayudamos a conocer las alternativas antes de tu visita.",
     image: "/images/fragancias.jpg",
@@ -70,7 +70,7 @@ export const products: Product[] = [
   {
     id: "accesorios",
     category: "accesorios",
-    name: "Pequeños grandes detalles",
+    name: "Sets de regalo",
     description:
       "Accesorios y complementos para sumar a tu estilo. Consultá por las piezas de nuestra selección.",
     image: "/images/accesorios.jpg",
@@ -80,12 +80,12 @@ export const products: Product[] = [
   {
     id: "coleccion",
     category: "accesorios",
-    name: "Algo lindo para regalar",
+    name: "Marroquinería y accesorios",
     description:
       "Carteras, perfumes y complementos: contanos qué estás buscando y te orientamos con las opciones disponibles.",
     image: "/images/coleccion.jpg",
     post: "DegFDmliWiK",
-    label: "Ideas para regalar",
+    label: "Carteras y cinturones",
   },
 ];
 
